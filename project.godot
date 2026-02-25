@@ -1,0 +1,17 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; but it can also be edited with a text editor.
+
+[application]
+
+config/name="GodotMathLib"
+config/features=PackedStringArray("4.2")
+config/icon="res://icon.svg"
+
+[autoload]
+
+MathLib="*res://addons/math_lib/math_lib.gd"
+
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/math_lib/plugin.cfg")
